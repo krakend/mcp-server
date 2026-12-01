@@ -72,7 +72,7 @@ mkdir -p ~/.krakend-mcp/{docs,search}
 
 #### Claude Code (Recommended - Full Experience)
 
-**Best experience**: Use the [KrakenD AI Assistant plugin](https://github.com/krakend/claude-code-plugin) for:
+**Best experience**: Use the [KrakenD plugin for Claude Code](https://github.com/krakend/claude-code-plugin) for:
 - Automatic binary management
 - 5 proactive Skills (auto-activate)
 - 1 Architecture Agent
@@ -442,7 +442,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines.
 
 ## Related Projects
 
-- **[KrakenD AI Assistant](https://github.com/krakend/claude-code-plugin)** - Claude Code plugin with proactive Skills and Architecture Agent (uses this MCP server)
+- **[KrakenD plugin for Claude Code](https://github.com/krakend/claude-code-plugin)** - Proactive Skills and an Architecture Agent for Claude Code (uses this MCP server)
 - **[KrakenD](https://github.com/krakend/krakend-ce)** - The open source API Gateway (Community Edition)
 
 ## Architecture
