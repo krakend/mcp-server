@@ -1,6 +1,16 @@
+<p align="center"><img src=".github/assets/banner.png" alt="KrakenD MCP Server: validate and audit KrakenD from any MCP client" width="100%" /></p>
+
 # KrakenD MCP Server
 
 **Universal MCP server for KrakenD API Gateway configuration validation, security auditing, and intelligent configuration assistance.**
+
+> [!TIP]
+> **Using Claude Code?** Install the [KrakenD plugin for Claude Code](https://github.com/krakend/claude-code-plugin) instead of setting up this server by hand. It installs and updates the MCP server for you, and adds Skills and an Architecture Agent:
+>
+> ```
+> /plugin marketplace add krakend/claude-code-plugin
+> /plugin install krakend-ai-assistant
+> ```
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Go Version](https://img.shields.io/badge/Go-1.25+-blue.svg)](https://golang.org)
@@ -12,12 +22,12 @@ KrakenD MCP Server is a [Model Context Protocol](https://modelcontextprotocol.io
 
 ### Features
 
-- ✅ **Configuration Validation** - Version-aware validation with specific error messages
-- 🔒 **Security Auditing** - Comprehensive security analysis with actionable recommendations
-- 🎯 **Feature Discovery** - Browse KrakenD features with CE/EE compatibility (offline-first, auto-refreshes every 7 days)
-- 📖 **Documentation Search** - Full-text search through official KrakenD documentation
-- 🔍 **Edition Detection** - Automatic CE vs EE feature detection
-- ⚡ **Flexible Configuration** - Automatic detection and support for both CE and EE FC variants
+- **Configuration Validation** - Version-aware validation with specific error messages
+- **Security Auditing** - Comprehensive security analysis with actionable recommendations
+- **Feature Discovery** - Browse KrakenD features with CE/EE compatibility (offline-first, auto-refreshes every 7 days)
+- **Documentation Search** - Full-text search through official KrakenD documentation
+- **Edition Detection** - Automatic CE vs EE feature detection
+- **Flexible Configuration** - Automatic detection and support for both CE and EE FC variants
 
 ## Installation
 
@@ -30,11 +40,11 @@ curl -sSL https://raw.githubusercontent.com/krakend/mcp-server/main/scripts/inst
 ```
 
 This script will:
-- ✅ Auto-detect your platform (macOS, Linux, Windows)
-- ✅ Download the correct binary
-- ✅ Verify checksums for security
-- ✅ Install to `/usr/local/bin/` (or `~/.local/bin/` if no write permissions)
-- ✅ Create data directory at `~/.krakend-mcp/`
+- Auto-detect your platform (macOS, Linux, Windows)
+- Download the correct binary
+- Verify checksums for security
+- Install to `/usr/local/bin/` (or `~/.local/bin/` if no write permissions)
+- Create data directory at `~/.krakend-mcp/`
 
 **Manual installation** - Download pre-compiled binaries from [GitHub Releases](https://github.com/krakend/mcp-server/releases):
 
@@ -62,11 +72,11 @@ mkdir -p ~/.krakend-mcp/{docs,search}
 
 #### Claude Code (Recommended - Full Experience)
 
-**🌟 Best Experience**: Use the [KrakenD AI Assistant plugin](https://github.com/krakend/claude-code-plugin) for:
-- ✅ Automatic binary management
-- ✅ 5 proactive Skills (auto-activate)
-- ✅ 1 Architecture Agent
-- ✅ Zero configuration
+**Best experience**: Use the [KrakenD plugin for Claude Code](https://github.com/krakend/claude-code-plugin) for:
+- Automatic binary management
+- 5 proactive Skills (auto-activate)
+- 1 Architecture Agent
+- Zero configuration
 
 Install plugin:
 ```bash
@@ -334,7 +344,7 @@ The server exposes 7 specialized tools:
 validate_config --config krakend.json
 
 # Returns:
-# ✅ Configuration is valid for KrakenD v2.7
+# Configuration is valid (validated with native KrakenD)
 # Edition required: Community Edition (CE)
 ```
 
@@ -344,10 +354,10 @@ validate_config --config krakend.json
 audit_security --config krakend.json
 
 # Returns:
-# 🔍 Security Audit Report
-# ⚠️ High: Missing authentication on /api/admin endpoints
-# ⚠️ Medium: CORS not configured
-# ✅ Rate limiting configured correctly
+# Security Audit Report
+# High: Missing authentication on /api/admin endpoints
+# Medium: CORS not configured
+# OK: Rate limiting configured correctly
 ```
 
 ### Feature Discovery
@@ -427,13 +437,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines.
 
 | KrakenD Version | MCP Server Version | Status |
 |----------------|-------------------|--------|
-| 2.x            | 0.6.3+            | ✅ Full support |
-| 1.x            | -                 | ⚠️ Limited support |
+| 2.x            | 0.6.3+            | Full support |
+| 1.x            | -                 | Limited support |
 
 ## Related Projects
 
-- **[KrakenD AI Assistant](https://github.com/krakend/claude-code-plugin)** - Claude Code plugin with proactive Skills and Architecture Agent (uses this MCP server)
-- **[KrakenD](https://github.com/krakend/krakend-ce)** - Ultra-performant open-source API Gateway
+- **[KrakenD plugin for Claude Code](https://github.com/krakend/claude-code-plugin)** - Proactive Skills and an Architecture Agent for Claude Code (uses this MCP server)
+- **[KrakenD](https://github.com/krakend/krakend-ce)** - The open source API Gateway (Community Edition)
 
 ## Architecture
 
@@ -483,11 +493,11 @@ Examples:
 
 This project is in active development. Current status:
 
-- ✅ Core MCP server implementation
-- ✅ All 7 tools functional and tested
-- ✅ Cross-platform builds (macOS, Linux, Windows)
-- ✅ Embedded documentation with offline search
-- ✅ **Automated testing suite** with CI/CD (28% coverage, threshold: 20%)
+- Core MCP server implementation
+- All 7 tools functional and tested
+- Cross-platform builds (macOS, Linux, Windows)
+- Embedded documentation with offline search
+- **Automated testing suite** with CI/CD (28% coverage, threshold: 20%)
 
 ### Testing
 
@@ -559,6 +569,6 @@ For security concerns, see [SECURITY.md](SECURITY.md).
 
 ---
 
-**Made with ❤️ by [KrakenD](https://www.krakend.io)**
+**Made with ♥ in Barcelona by [KrakenD](https://www.krakend.io)**
 
 *Part of the KrakenD ecosystem - The fastest API Gateway with auto-generated documentation*
