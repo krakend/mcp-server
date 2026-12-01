@@ -4,6 +4,14 @@
 
 **Universal MCP server for KrakenD API Gateway configuration validation, security auditing, and intelligent configuration assistance.**
 
+> [!TIP]
+> **Using Claude Code?** Install the [KrakenD plugin for Claude Code](https://github.com/krakend/claude-code-plugin) instead of setting up this server by hand. It installs and updates the MCP server for you, and adds Skills and an Architecture Agent:
+>
+> ```
+> /plugin marketplace add krakend/claude-code-plugin
+> /plugin install krakend-ai-assistant
+> ```
+
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Go Version](https://img.shields.io/badge/Go-1.25+-blue.svg)](https://golang.org)
 [![MCP Protocol](https://img.shields.io/badge/MCP-1.0-green.svg)](https://modelcontextprotocol.io)
