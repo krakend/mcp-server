@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/banner.png" alt="KrakenD MCP Server: validate and audit KrakenD from any MCP client" width="100%" /></p>
+
 # KrakenD MCP Server
 
 **Universal MCP server for KrakenD API Gateway configuration validation, security auditing, and intelligent configuration assistance.**
